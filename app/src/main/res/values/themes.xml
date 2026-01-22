@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Empty base theme for Compose -->
+    <style name="Theme.MusicPlayer" parent="android:Theme.NoTitleBar" />
+
+</resources>
